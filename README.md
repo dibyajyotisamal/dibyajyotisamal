@@ -12,7 +12,7 @@
 ---
 
 I'm a former software developer at Accenture, now focused on solving business problems with data.  
-Over the last year, I’ve independently designed and delivered data projects that generate insights for real-world decision-making — from **investment strategy** to **resume optimization**.
+Over the last year, I’ve independently designed and delivered data projects that generate insights for real-world decision-making — from **investment strategy** to **data ingestion pipeline**.
 
 I specialize in:  
 - Extracting and cleaning messy real-world data using **SQL**  
