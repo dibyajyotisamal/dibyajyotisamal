@@ -43,7 +43,6 @@ I specialize in:
 
 ## 🔧 Currently Working On
 
-- 📊 Finalizing my e-commerce data QA pipeline using PostgreSQL (Olist dataset)  
 - 🧠 Preparing for **PL-300** (Power BI Data Analyst Associate)  
 - 🌐 Publishing a personal portfolio site with interactive project showcases  
 
