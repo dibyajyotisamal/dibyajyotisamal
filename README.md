@@ -24,6 +24,14 @@ I specialize in:
 
 ## 🚀 Featured Projects
 
+### 🔹 [E-Commerce Revenue Integrity Pipeline](https://github.com/dibyajyotisamal/ecommerce-revenue-integrity-pipeline)  
+**Problem:** Raw e-commerce transaction logs contained duplicate keys, malformed dates/emails, and placeholder outliers (9,999,999.99) that inflated reported gross revenue by ₹350M.  
+**Solution:** Created a modular Python data cleaning pipeline and two-stage EDA workflow to validate 9,338 orders and evaluate payment-channel return risk.  
+**Impact:** Eliminated >2,270% revenue distortion, restored true AOV (₹1,650.61), and surfaced high-return channels (COD at 16.30%) and Tuesday order peaks for Operations and Marketing.  
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Pytest, uv
+
+---
+
 ### 🔹 [Global Fund Strategy Dashboard](https://github.com/dibyajyotisamal/global-private-capital-trends)  
 **Problem:** Institutional investors lacked visibility into the $24.2T in private capital across fund strategies.  
 **Solution:** Built a 7-panel Power BI dashboard using Preqin 2025 data, modeled after frameworks used by BlackRock.  
@@ -32,13 +40,6 @@ I specialize in:
 
 ---
 
-### 🔹 [Job Hunt Optimizer App (AWS PartyRock)](https://github.com/dibyajyotisamal/job_hunt_optimizer)  
-**Problem:** Job seekers often lack targeted, actionable resume feedback.  
-**Solution:** Built an LLM-powered resume assistant using AWS PartyRock and prompt engineering.  
-**Impact:** Delivers customized resume critiques and outputs in structured JSON format for automation, dashboarding, or version tracking.  
-**Tools:** AWS PartyRock, Prompt Engineering, JSON, Resume QA
-
----
 
 ## 🔧 Currently Working On
 
