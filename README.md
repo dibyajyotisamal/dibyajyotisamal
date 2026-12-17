@@ -24,6 +24,14 @@ I specialize in:
 
 ## 🚀 Featured Projects
 
+### 🔹 [Data Job Market SQL Analysis](https://github.com/dibyajyotisamal/data-job-analysis-sql)  
+**Problem:** Aspiring Data Analysts lacked clear, data-backed visibility into which roles offer the highest salaries and which skills balance strong market demand with competitive pay.  
+**Solution:** Built a structured PostgreSQL project with automated database setup and five sequential analysis queries using CTEs, multi-table joins, and aggregations to evaluate top-paying jobs, in-demand skills, salary trends, and optimal skill combinations.  
+**Impact:** Delivered a reproducible SQL analytics workflow that filters out low-demand outliers and highlights the highest-leverage skills to prioritize for Data Analyst career planning and remote role benchmarking.  
+**Tools:** SQL, PostgreSQL, CTEs, Joins & Aggregations, Git/GitHub, VS Code  
+
+---
+
 ### 🔹 [E-Commerce Revenue Integrity Pipeline](https://github.com/dibyajyotisamal/ecommerce-revenue-integrity-pipeline)  
 **Problem:** Raw e-commerce transaction logs contained duplicate keys, malformed dates/emails, and placeholder outliers (9,999,999.99) that inflated reported gross revenue by ₹350M.  
 **Solution:** Created a modular Python data cleaning pipeline and two-stage EDA workflow to validate 9,338 orders and evaluate payment-channel return risk.  
